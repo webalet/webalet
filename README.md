@@ -73,10 +73,18 @@ Drop in your DXF parts, Nestra arranges them on the sheet, prepares the cut and 
 <a href="https://github.com/webalet?tab=achievements"><img src="assets/quickdraw.png" width="120" alt="Quickdraw achievement"/></a><br/>
 <b>Quickdraw</b><br/><sub>Closed an issue within 5 minutes ⚡<br/>5 dakikada issue kapattım</sub>
 </td>
+<td align="center" width="200">
+<a href="https://github.com/webalet?tab=achievements"><img src="assets/pull-shark.png" width="120" alt="Pull Shark achievement"/></a><br/>
+<b>Pull Shark</b><br/><sub>Got pull requests merged 🦈<br/>PR’larım birleştirildi</sub>
+</td>
+<td align="center" width="200">
+<a href="https://github.com/webalet?tab=achievements"><img src="assets/pair-extraordinaire.png" width="120" alt="Pair Extraordinaire achievement"/></a><br/>
+<b>Pair Extraordinaire</b><br/><sub>Co-authored merged PRs 🤝<br/>Ortak yazdığım PR birleştirildi</sub>
+</td>
 </tr>
 </table>
 
-<sub>Next up / Sıradakiler: 🦈 Pull Shark · 🤝 Pair Extraordinaire · ⭐ Starstruck</sub>
+<sub>Next up / Sıradakiler: ⭐ Starstruck · 🧠 Galaxy Brain</sub>
 
 </div>
 
